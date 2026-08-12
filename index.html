@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-business EAFIT — Where Great Ideas Meet Capital</title>
+<meta name="description" content="E-business EAFIT connects vetted e-business projects in Colombia with investors ready to fund what's next.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__brand">
+      <img src="logo.png" alt="E-business EAFIT" class="nav__logo">
+      <span class="nav__brand-text">E-business EAFIT</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#marketplace">Marketplace</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="btn btn--ghost" id="listProjectNavBtn">List Your Project</button>
+      <button class="btn btn--primary" id="investNavBtn">Invest Now</button>
+    </div>
+
+    <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <div class="nav__mobile" id="navMobile">
+    <a href="#how-it-works">How It Works</a>
+    <a href="#marketplace">Marketplace</a>
+    <a href="#why-us">Why Us</a>
+    <a href="#faq">FAQ</a>
+    <button class="btn btn--ghost" id="listProjectMobileBtn">List Your Project</button>
+    <button class="btn btn--primary" id="investMobileBtn">Invest Now</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">A B2B INVESTMENT MARKETPLACE — COLOMBIA</p>
+        <h1 class="hero__title">Where Colombian e-business ideas meet the capital to build them.</h1>
+        <p class="hero__sub">E-business EAFIT connects vetted e-business projects with investors ready to fund what's next — full financial projections, funding needs, and direct access, in one place.</p>
+        <div class="hero__actions">
+          <button class="btn btn--primary btn--lg" id="investHeroBtn">Invest Now</button>
+          <button class="btn btn--outline btn--lg" id="listProjectHeroBtn">List Your Project</button>
+        </div>
+        <div class="hero__proof">
+          <span>For investors seeking vetted deal flow</span>
+          <span class="dot">•</span>
+          <span>For founders seeking real capital</span>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="false">
+        <div class="ledger-card ledger-card--hero">
+          <div class="ledger-card__top">
+            <span class="ledger-card__tag">LOGISTICS TECH</span>
+            <span class="ledger-card__id">DEAL №014</span>
+          </div>
+          <h3 class="ledger-card__name">Urban Logistics Co.</h3>
+          <p class="ledger-card__pitch">Last-mile delivery network for mid-size Colombian cities.</p>
+          <div class="ledger-card__row">
+            <div>
+              <span class="ledger-card__label">Funding required</span>
+              <span class="ledger-card__value">COP $85,000,000</span>
+            </div>
+            <div>
+              <span class="ledger-card__label">Raised</span>
+              <span class="ledger-card__value">62%</span>
+            </div>
+          </div>
+          <div class="progress">
+            <div class="progress__bar" style="width:62%"></div>
+          </div>
+          <p class="ledger-card__foot">Live on the marketplace</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ THE PROBLEM ============ -->
+  <section class="problem">
+    <div class="section__inner">
+      <p class="eyebrow">THE PROBLEM</p>
+      <h2 class="section__title">Good ideas and good capital rarely find each other.</h2>
+      <div class="problem__grid">
+        <div class="problem__card">
+          <span class="problem__mark">FOR ENTREPRENEURS</span>
+          <p>Brilliant e-business ideas often stall — not from lack of merit, but from lack of access to investors who understand them and are ready to act.</p>
+        </div>
+        <div class="problem__card">
+          <span class="problem__mark">FOR INVESTORS</span>
+          <p>Finding vetted, promising e-business projects in Colombia takes time and trust most investors don't have the network to build alone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="how" id="how-it-works">
+    <div class="section__inner">
+      <p class="eyebrow">HOW IT WORKS</p>
+      <h2 class="section__title">One platform, two paths to the same outcome.</h2>
+
+      <div class="tabs">
+        <button class="tab tab--active" data-tab="investors">For Investors</button>
+        <button class="tab" data-tab="entrepreneurs">For Entrepreneurs</button>
+      </div>
+
+      <ol class="steps" id="stepsInvestors">
+        <li class="step">
+          <span class="step__num">01</span>
+          <div>
+            <h3>Browse vetted projects</h3>
+            <p>Explore live e-business projects, each reviewed before it reaches the marketplace.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">02</span>
+          <div>
+            <h3>Review the details</h3>
+            <p>Access business models, financial projections, and the exact capital required for each project.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">03</span>
+          <div>
+            <h3>Invest with confidence</h3>
+            <p>Connect directly with project owners and fund the ventures you believe in.</p>
+          </div>
+        </li>
+      </ol>
+
+      <ol class="steps steps--hidden" id="stepsEntrepreneurs">
+        <li class="step">
+          <span class="step__num">01</span>
+          <div>
+            <h3>Submit your project</h3>
+            <p>Share your business idea, financial projections, and the funding you need to grow.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">02</span>
+          <div>
+            <h3>Get reviewed</h3>
+            <p>Our team evaluates every project before it goes live, so investors can trust what they see.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">03</span>
+          <div>
+            <h3>Connect with investors</h3>
+            <p>Meet investors actively looking to fund projects like yours — no cold outreach required.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ MARKETPLACE / FEATURED PROJECTS ============ -->
+  <section class="marketplace" id="marketplace">
+    <div class="section__inner">
+      <p class="eyebrow">ON THE MARKETPLACE</p>
+      <h2 class="section__title">Live projects, real numbers.</h2>
+      <p class="section__sub">A sample of the kind of projects investors find on E-business EAFIT.</p>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY US ============ -->
+  <section class="why" id="why-us">
+    <div class="section__inner">
+      <p class="eyebrow eyebrow--inverse">WHY E-BUSINESS EAFIT</p>
+      <h2 class="section__title section__title--inverse">Built on trust, not guesswork.</h2>
+
+      <div class="why__grid">
+        <div class="why__card">
+          <span class="why__num">01</span>
+          <h3>Rigorous vetting</h3>
+          <p>Every project is reviewed for viability before it ever reaches an investor.</p>
+        </div>
+        <div class="why__card">
+          <span class="why__num">02</span>
+          <h3>Full transparency</h3>
+          <p>Real financial projections and funding requirements, visible up front — no surprises.</p>
+        </div>
+        <div class="why__card">
+          <span class="why__num">03</span>
+          <h3>Direct connections</h3>
+          <p>Talk directly to the teams behind the projects you're considering funding.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials">
+    <div class="section__inner">
+      <p class="eyebrow">FROM THE MARKETPLACE</p>
+      <div class="testimonials__grid">
+        <blockquote class="testimonial">
+          <p>"I finally have a way to see real projections before I commit capital, instead of relying on a pitch deck and a handshake."</p>
+          <footer>— Investor, Medellín</footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"We spent months chasing investor meetings. On E-business EAFIT, the right investor found us."</p>
+          <footer>— Founder, Bogotá</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq" id="faq">
+    <div class="section__inner section__inner--narrow">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="section__title">Questions, answered.</h2>
+
+      <div class="accordion" id="accordion">
+        <div class="accordion__item">
+          <button class="accordion__trigger">
+            <span class="accordion__num">01</span>
+            <span>How are projects vetted before appearing on the marketplace?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__panel">
+            <p>Every submission is reviewed against a set of viability criteria — including problem-solution fit, financial realism, and team readiness — before it's approved to go live.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__trigger">
+            <span class="accordion__num">02</span>
+            <span>Is there a minimum investment amount?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__panel">
+            <p>Minimums are set individually by each project based on its funding structure. You'll see the required amount clearly listed on every project page.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__trigger">
+            <span class="accordion__num">03</span>
+            <span>How do I list my project as an entrepreneur?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__panel">
+            <p>Select "List Your Project," complete the submission form with your business details and funding needs, and our team will review it before publishing.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__trigger">
+            <span class="accordion__num">04</span>
+            <span>Does E-business EAFIT charge fees?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__panel">
+            <p>Browsing the marketplace is free for investors. Fee structures for completed deals are communicated directly during the connection process.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="accordion__trigger">
+            <span class="accordion__num">05</span>
+            <span>Is my financial information kept confidential?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__panel">
+            <p>Yes. Sensitive financial detail is only shared with parties who have expressed verified interest in a specific project.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final-cta">
+    <div class="section__inner section__inner--center">
+      <h2 class="final-cta__title">Ready to find your next investment?</h2>
+      <p>Join the investors and founders already building on E-business EAFIT.</p>
+      <div class="final-cta__actions">
+        <button class="btn btn--primary btn--lg" id="investFinalBtn">Invest Now</button>
+        <button class="btn btn--outline-light btn--lg" id="listProjectFinalBtn">List Your Project</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <img src="logo.png" alt="E-business EAFIT" class="footer__logo">
+      <p>A B2B marketplace connecting Colombian e-business projects with the investors ready to fund them.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Platform</h4>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#marketplace">Marketplace</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="footer__col">
+      <h4>Get Started</h4>
+      <a href="#" id="footerInvestLink">Invest Now</a>
+      <a href="#" id="footerListLink">List Your Project</a>
+    </div>
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <a href="mailto:hello@ebusinesseafit.com">hello@ebusinesseafit.com</a>
+      <span>Medellín, Colombia</span>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 E-business EAFIT. A university project prototype.</span>
+  </div>
+</footer>
+
+<!-- ============ PROJECT DETAIL MODAL ============ -->
+<div class="modal" id="projectModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__panel modal__panel--wide" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+    <button class="modal__close" data-close-modal aria-label="Close">×</button>
+    <div id="projectModalBody"><!-- Populated by script.js --></div>
+  </div>
+</div>
+
+<!-- ============ LIST YOUR PROJECT MODAL ============ -->
+<div class="modal" id="listModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="listModalTitle">
+    <button class="modal__close" data-close-modal aria-label="Close">×</button>
+    <div id="listModalBody">
+      <p class="eyebrow">LIST YOUR PROJECT</p>
+      <h3 id="listModalTitle">Tell us about your project</h3>
+      <form id="listForm" novalidate>
+        <div class="field">
+          <label for="founderName">Full name</label>
+          <input type="text" id="founderName" name="founderName" required>
+          <span class="field__error">Please enter your name.</span>
+        </div>
+        <div class="field">
+          <label for="founderEmail">Email</label>
+          <input type="email" id="founderEmail" name="founderEmail" required>
+          <span class="field__error">Please enter a valid email.</span>
+        </div>
+        <div class="field">
+          <label for="projectName">Project name</label>
+          <input type="text" id="projectName" name="projectName" required>
+          <span class="field__error">Please enter your project name.</span>
+        </div>
+        <div class="field">
+          <label for="fundingNeeded">Funding needed (COP)</label>
+          <input type="text" id="fundingNeeded" name="fundingNeeded" placeholder="e.g. 50,000,000" required>
+          <span class="field__error">Please enter the amount you're seeking.</span>
+        </div>
+        <div class="field">
+          <label for="projectDesc">Project description</label>
+          <textarea id="projectDesc" name="projectDesc" rows="4" required></textarea>
+          <span class="field__error">Please describe your project.</span>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg btn--block">Submit for review</button>
+      </form>
+      <div class="form-success" id="listFormSuccess" hidden>
+        <p class="form-success__title">Application received.</p>
+        <p>This is a front-end prototype, so no data has been sent to a live server. In the final version, our team would review your submission and follow up within a few business days.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ INVEST INTEREST CONFIRMATION MODAL ============ -->
+<div class="modal" id="interestModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="interestModalTitle">
+    <button class="modal__close" data-close-modal aria-label="Close">×</button>
+    <div id="interestModalBody">
+      <p class="eyebrow">EXPRESS INTEREST</p>
+      <h3 id="interestModalTitle">Interest noted</h3>
+      <p id="interestModalText">In the live version of E-business EAFIT, this would notify the project team and give you access to their full financial documentation.</p>
+      <button class="btn btn--primary btn--block" data-close-modal>Close</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
